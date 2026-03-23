@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title }}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Barlow+Condensed:wght@300;400;500;600;700;800&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ base_path }}/static/styles.css">
+</head>
+<body>
+  <div class="hero" id="hero"></div>
+
+  <nav class="subnav" id="subnav">
+    <a href="#overview" class="active">Overview</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#phase1">Phase 1 — Foundation</a>
+    <a href="#phase2">Phase 2 — Build</a>
+    <a href="#phase3">Phase 3 — Power</a>
+    <a href="#phase4">Phase 4 — Peak</a>
+    <a href="#tracker">Tracker</a>
+    <a href="#references">References</a>
+  </nav>
+
+  <div class="container">
+    <section id="overview">
+      <div class="section-header">
+        <span class="section-eyebrow">Program Design</span>
+        <h2 class="section-title">Three <em>Pillars</em></h2>
+      </div>
+      <div class="pillars" id="pillars"></div>
+
+      <div class="section-header" style="margin-top:48px">
+        <span class="section-eyebrow">Phases</span>
+        <h2 class="section-title">Eight-Week <em>Progression</em></h2>
+      </div>
+      <div class="phase-grid" id="phase-grid"></div>
+
+      <div class="section-header" style="margin-top:48px">
+        <span class="section-eyebrow">What You'll Need</span>
+        <h2 class="section-title">Equipment</h2>
+      </div>
+      <p id="equipment-intro" style="font-size:15px;color:var(--muted);margin-bottom:8px"></p>
+      <div class="equipment-list" id="equipment-list"></div>
+      <p id="overview-tip" style="font-size:14px;color:var(--muted);margin-top:16px"></p>
+    </section>
+
+    <section id="schedule">
+      <div class="section-header">
+        <span class="section-eyebrow">At a Glance</span>
+        <h2 class="section-title">Full <em>Schedule</em></h2>
+      </div>
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>Week</th>
+            <th>Phase</th>
+            <th>Mon — Baseline</th>
+            <th>Tue</th>
+            <th>Wed</th>
+            <th>Thu</th>
+            <th>Fri</th>
+          </tr>
+        </thead>
+        <tbody id="schedule-body"></tbody>
+      </table>
+    </section>
+
+    <div id="phases-root"></div>
+
+    <section id="tracker">
+      <div class="section-header">
+        <span class="section-eyebrow">Weekly Recording</span>
+        <h2 class="section-title">Progress <em>Tracker</em></h2>
+      </div>
+      <p style="font-size:15px;color:var(--muted);margin-bottom:12px">
+        Enter your Monday baseline scores. Shoulder turn and rotational throw are the most direct golf performance predictors.
+      </p>
+      <div class="save-status" id="save-status" aria-live="polite">Loading saved progress…</div>
+      <div class="tracker-wrap">
+        <div class="tracker-grid" id="tracker-grid"></div>
+      </div>
+      <div id="notes-root" class="notes-root"></div>
+    </section>
+
+    <section id="references">
+      <div class="section-header">
+        <span class="section-eyebrow">Research Basis</span>
+        <h2 class="section-title">References</h2>
+      </div>
+      <ul class="ref-list" id="references-list"></ul>
+    </section>
+  </div>
+
+  <footer style="padding:40px clamp(24px,5vw,60px);border-top:1px solid var(--border2);text-align:center">
+    <p style="font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">
+      8-Week Golf Fitness Plan · Evidence-Based Training · Consult a physician before beginning any new exercise program
+    </p>
+  </footer>
+
+  <!-- Floating workout timer -->
+  <div class="timer-fab" id="timer-fab">
+    <div class="timer-display" id="timer-display">00:00</div>
+    <div class="timer-controls">
+      <button class="timer-btn timer-btn-start" id="timer-start" title="Start">▶</button>
+      <button class="timer-btn timer-btn-pause" id="timer-pause" title="Pause" style="display:none">⏸</button>
+      <button class="timer-btn timer-btn-reset" id="timer-reset" title="Reset">↺</button>
+    </div>
+  </div>
+
+  <script>
+    window.APP_CONFIG = {{ app_config | tojson }};
+  </script>
+  <script src="{{ base_path }}/static/app.js" defer></script>
+</body>
+</html>
