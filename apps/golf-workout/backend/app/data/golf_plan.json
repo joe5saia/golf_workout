@@ -1,0 +1,1733 @@
+{
+  "plan_slug": "golf-fitness-v1",
+  "title": "8-Week Golf Fitness Plan",
+  "subtitle": "Evidence-Based · 5 Sessions / Week · 30 Minutes Each",
+  "duration_weeks": 8,
+  "sessions_per_week": 5,
+  "workouts_total": 40,
+  "app_base_path": "/golf",
+  "hero": {
+    "eyebrow": "Golf Performance Training",
+    "title_html": "8-Week<br>Fitness <em>Plan</em>",
+    "stats": [
+      {
+        "value": "8",
+        "label": "Weeks"
+      },
+      {
+        "value": "40",
+        "label": "Workouts"
+      },
+      {
+        "value": "4",
+        "label": "Phases"
+      },
+      {
+        "value": "30 min",
+        "label": "Per Session"
+      }
+    ]
+  },
+  "overview": {
+    "pillars": [
+      {
+        "roman": "I",
+        "name": "Mobility",
+        "icon": "🔄",
+        "description": "Hip and thoracic spine range of motion drives the X-factor — the hip-shoulder separation that is the primary predictor of club head speed. Transverse plane hip flexibility alone accounts for up to 48% of ball speed variability.",
+        "stat": "↗ 48% of ball speed variability from hip flexibility (McHugh et al.)"
+      },
+      {
+        "roman": "II",
+        "name": "Strength",
+        "icon": "💪",
+        "description": "Golf is a ground-up sport. Power originates in the lower body, transfers through the core, and is expressed at the club face. Torso rotational strength and hip abduction strength show the strongest correlation with performance gains.",
+        "stat": "↗ Significant torso & hip strength gains in 8-week programs (Lephart et al., 2007)"
+      },
+      {
+        "roman": "III",
+        "name": "Rate of Force Development",
+        "icon": "⚡",
+        "description": "The element most programs miss. Explosive training — jumps, med ball throws, speed drills — converts strength into club head velocity. Introduced progressively in Phase 3 once a foundation is established.",
+        "stat": "↗ 4.1% club head speed / 5.2% distance (Uthoff et al., 8-week combined program)"
+      }
+    ],
+    "equipment_intro": "Most exercises can be modified to bodyweight. Resistance bands cover the majority of the program.",
+    "equipment": [
+      "Resistance Bands (light / medium / heavy)",
+      "Dumbbells or Kettlebell",
+      "Medicine Ball (8–10 lbs)",
+      "Box or Bench (optional)",
+      "Open Wall Space"
+    ],
+    "tip": "💡 Click any exercise name in the workout tables to expand step-by-step instructions."
+  },
+  "schedule": [
+    {
+      "week_index": 1,
+      "phase_key": "p1",
+      "phase_name": "Foundation",
+      "monday": "Baseline Assessment",
+      "tuesday": "Mobility: Hips & T-Spine",
+      "wednesday": "Lower Body Strength",
+      "thursday": "Rotational Core",
+      "friday": "Full Body Integration"
+    },
+    {
+      "week_index": 2,
+      "phase_key": "p1",
+      "phase_name": "Foundation",
+      "monday": "Baseline Assessment",
+      "tuesday": "Mobility: Hips & T-Spine",
+      "wednesday": "Lower Body Strength",
+      "thursday": "Rotational Core",
+      "friday": "Full Body Integration"
+    },
+    {
+      "week_index": 3,
+      "phase_key": "p2",
+      "phase_name": "Build",
+      "monday": "Baseline Assessment",
+      "tuesday": "Loaded Mobility + Activation",
+      "wednesday": "Lower Body Strength+",
+      "thursday": "Rotational Core + Anti-Rotation",
+      "friday": "Kinetic Chain Integration"
+    },
+    {
+      "week_index": 4,
+      "phase_key": "p2",
+      "phase_name": "Build",
+      "monday": "Baseline Assessment",
+      "tuesday": "Loaded Mobility + Activation",
+      "wednesday": "Lower Body Strength+",
+      "thursday": "Rotational Core + Anti-Rotation",
+      "friday": "Kinetic Chain Integration"
+    },
+    {
+      "week_index": 5,
+      "phase_key": "p3",
+      "phase_name": "Power",
+      "monday": "Baseline Assessment",
+      "tuesday": "Mobility + Explosive Activation",
+      "wednesday": "Lower Body Power",
+      "thursday": "Rotational Power",
+      "friday": "Full Body Power"
+    },
+    {
+      "week_index": 6,
+      "phase_key": "p3",
+      "phase_name": "Power",
+      "monday": "Baseline Assessment",
+      "tuesday": "Mobility + Explosive Activation",
+      "wednesday": "Lower Body Power",
+      "thursday": "Rotational Power",
+      "friday": "Full Body Power"
+    },
+    {
+      "week_index": 7,
+      "phase_key": "p4",
+      "phase_name": "Peak",
+      "monday": "Baseline Assessment",
+      "tuesday": "Mobility + CNS Primer",
+      "wednesday": "Strength-Power",
+      "thursday": "Rotational Power Peak",
+      "friday": "Full Kinetic Chain"
+    },
+    {
+      "week_index": 8,
+      "phase_key": "p4",
+      "phase_name": "Peak",
+      "monday": "Baseline Assessment",
+      "tuesday": "Mobility + CNS Primer",
+      "wednesday": "Strength-Power",
+      "thursday": "Rotational Power Peak",
+      "friday": "Full Kinetic Chain"
+    }
+  ],
+  "baseline_sections": [
+    {
+      "id": "baseline-mob",
+      "label": "Part A — Mobility Screen (10 min)",
+      "tests": [
+        {
+          "name": "Shoulder Turn",
+          "how": "Stand in golf posture, arms crossed. Rotate to backswing. Partner notes position.",
+          "record": "Degrees or qualitative (L/R)"
+        },
+        {
+          "name": "Hip 90/90 Sit",
+          "how": "Front and rear leg at 90°. Can you sit upright without rounding?",
+          "record": "Easy / Moderate / Difficult (each side)"
+        },
+        {
+          "name": "Half-Kneeling Thoracic Rotation",
+          "how": "Half-kneel, hand behind head. Rotate elbow toward ceiling.",
+          "record": "Qualitative (each side)"
+        },
+        {
+          "name": "Hip Hinge Wall Test",
+          "how": "Stand 6″ from wall, hinge without touching it. Does back round before 45°?",
+          "record": "Pass / Compensates"
+        }
+      ]
+    },
+    {
+      "id": "baseline-str",
+      "label": "Part B — Strength & Balance (10 min)",
+      "tests": [
+        {
+          "name": "Single-Leg Balance",
+          "how": "One leg, eyes open, slight knee bend. Time until touch down.",
+          "record": "Seconds (L and R)"
+        },
+        {
+          "name": "Bodyweight Squat (60 sec)",
+          "how": "Full squat to parallel, count reps in 60 seconds.",
+          "record": "Total reps"
+        },
+        {
+          "name": "Push-Up (30 sec)",
+          "how": "Full push-up, nose to ground. Count reps in 30 seconds.",
+          "record": "Total reps"
+        },
+        {
+          "name": "Side Plank",
+          "how": "Full side plank hold. Time each side.",
+          "record": "Seconds (L and R)"
+        }
+      ]
+    },
+    {
+      "id": "baseline-pow",
+      "label": "Part C — Power Screen (10 min)",
+      "tests": [
+        {
+          "name": "Broad Jump",
+          "how": "Two-foot jump for max distance. Best of 3.",
+          "record": "Distance (inches or feet)"
+        },
+        {
+          "name": "Med Ball Rotational Toss",
+          "how": "Side-on to wall, rotate and throw. *Sub: full practice swings in 30 sec.",
+          "record": "Distance or reps (each side)"
+        }
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "key": "phase1",
+      "phase_key": "p1",
+      "number": 1,
+      "card_label": "Weeks 1–2",
+      "card_name": "Foundation",
+      "card_weeks": "8 Workouts",
+      "card_focus": "Movement quality, mobility baseline, basic strength. Control before speed.",
+      "card_tags": [
+        "Movement",
+        "Mobility",
+        "Bodyweight"
+      ],
+      "header_color": "rgba(74,124,63,.12)",
+      "accent_color": "",
+      "header_title": "Foundation",
+      "header_subtitle": "Weeks 1–2 · Movement Quality · Basic Strength",
+      "description": "Go through full range of motion with control — not speed. Rest 45–60 seconds between sets. Learn the movement patterns; do not push through pain.",
+      "baseline_box": {
+        "title": "Monday — Weekly Baseline Assessment (30 Min)",
+        "subtitle": "Identical test every Monday. Record all scores. Consistency in the test is essential.",
+        "sections": [
+          "baseline-mob",
+          "baseline-str",
+          "baseline-pow"
+        ]
+      },
+      "days": [
+        {
+          "id": "p1d2",
+          "indicator": "Day 2 — Tue",
+          "title": "Mobility: Hips & Thoracic Spine",
+          "exercises": [
+            {
+              "name": "Cat-Cow",
+              "sets": "2 × 10",
+              "cue": "Slow and controlled; link breath to movement"
+            },
+            {
+              "name": "Hip Circles (standing)",
+              "sets": "2 × 10 each dir",
+              "cue": "Keep upper body still"
+            },
+            {
+              "name": "90/90 Hip Stretch",
+              "sets": "2 × 60 sec / side",
+              "cue": "Sit tall; don't let torso collapse"
+            },
+            {
+              "name": "Half-Kneeling Thoracic Rotation",
+              "sets": "3 × 10 / side",
+              "cue": "Rotate from mid-back, not lower back"
+            },
+            {
+              "name": "A-Frame Stretch",
+              "sets": "2 × 10 / side",
+              "cue": "Reach long arm toward ceiling; feel spinal rotation"
+            },
+            {
+              "name": "Brettzel Stretch",
+              "sets": "2 × 60 sec / side",
+              "cue": "Keep bottom knee pinned; shoulders stay close to floor"
+            },
+            {
+              "name": "Cross-Body Shoulder Stretch",
+              "sets": "2 × 30 sec / side",
+              "cue": "Press into wall to stabilize shoulder blade"
+            },
+            {
+              "name": "Hip Flexor Lunge Stretch",
+              "sets": "2 × 30 sec / side",
+              "cue": "Tuck pelvis under; feel front of hip stretch"
+            }
+          ]
+        },
+        {
+          "id": "p1d3",
+          "indicator": "Day 3 — Wed",
+          "title": "Lower Body Strength & Stability",
+          "exercises": [
+            {
+              "name": "Goblet Squat (light)",
+              "sets": "3 × 10",
+              "cue": "Chest tall, knees track over toes"
+            },
+            {
+              "name": "Romanian Deadlift (BW or light)",
+              "sets": "3 × 10",
+              "cue": "Hinge at hips; feel hamstrings load"
+            },
+            {
+              "name": "Lateral Band Walk",
+              "sets": "2 × 15 steps / dir",
+              "cue": "Stay low; don't let knees cave in"
+            },
+            {
+              "name": "Single-Leg Balance (eyes open)",
+              "sets": "3 × 30 sec / side",
+              "cue": "Slight knee bend; focus on stillness"
+            },
+            {
+              "name": "Glute Bridge",
+              "sets": "3 × 15",
+              "cue": "Drive through heels; squeeze glutes at top"
+            },
+            {
+              "name": "Dead Bug",
+              "sets": "3 × 8 / side",
+              "cue": "Lower back stays flat on floor throughout"
+            }
+          ]
+        },
+        {
+          "id": "p1d4",
+          "indicator": "Day 4 — Thu",
+          "title": "Rotational Core",
+          "exercises": [
+            {
+              "name": "Pallof Press (band or cable)",
+              "sets": "3 × 10 / side",
+              "cue": "Press straight out; resist rotation — don't let band pull you"
+            },
+            {
+              "name": "Standing Band Chop (high to low)",
+              "sets": "3 × 10 / side",
+              "cue": "Rotate hips and shoulders together; pivot back foot"
+            },
+            {
+              "name": "Side Plank",
+              "sets": "3 × 20 sec / side",
+              "cue": "Straight line head to heel"
+            },
+            {
+              "name": "Bird Dog",
+              "sets": "3 × 8 / side",
+              "cue": "Extend arm and opposite leg; keep hips level"
+            },
+            {
+              "name": "Russian Twist (bodyweight)",
+              "sets": "3 × 12 / side",
+              "cue": "Feet elevated; rotate from torso, not arms"
+            },
+            {
+              "name": "Golf Posture Hold",
+              "sets": "3 × 30 sec",
+              "cue": "Maintain hip hinge; feel glutes engaged"
+            }
+          ]
+        },
+        {
+          "id": "p1d5",
+          "indicator": "Day 5 — Fri",
+          "title": "Full Body Integration",
+          "exercises": [
+            {
+              "name": "Hip Hinge with Arm Rotation",
+              "sets": "3 × 10 / side",
+              "cue": "Hinge first, then layer in thoracic rotation"
+            },
+            {
+              "name": "Step-Up with Rotation (BW)",
+              "sets": "3 × 8 / side",
+              "cue": "Drive knee up; rotate over lead leg at top"
+            },
+            {
+              "name": "Wall Squat with Rotation",
+              "sets": "3 × 10 / side",
+              "cue": "Sit into squat; rotate upper body only"
+            },
+            {
+              "name": "Standing Row with Rotation (band)",
+              "sets": "3 × 10 / side",
+              "cue": "Row to hip; rotate torso into follow-through"
+            },
+            {
+              "name": "Reverse Lunge with Reach",
+              "sets": "3 × 8 / side",
+              "cue": "Step back; reach opposite arm across body"
+            },
+            {
+              "name": "Swing Posture Breathing Hold",
+              "sets": "3 × 30 sec",
+              "cue": "Hold golf setup; exhale and feel core activate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phase2",
+      "phase_key": "p2",
+      "number": 2,
+      "card_label": "Weeks 3–4",
+      "card_name": "Build",
+      "card_weeks": "8 Workouts",
+      "card_focus": "Add load and complexity. Single-leg stability, anti-rotation, progressive resistance.",
+      "card_tags": [
+        "Load",
+        "Stability",
+        "+Weight"
+      ],
+      "header_color": "rgba(201,168,76,.10)",
+      "accent_color": "var(--gold)",
+      "header_title": "Build",
+      "header_subtitle": "Weeks 3–4 · Progressive Load · Rotational Stability",
+      "description": "Add resistance to mobility work. Introduce single-leg loading and anti-rotation challenges. Rest 60 seconds between sets.",
+      "baseline_box": {
+        "title": "Monday — Same Baseline Assessment (30 Min)",
+        "subtitle": "Identical protocol every Monday. See Phase 1 for full test details.",
+        "sections": []
+      },
+      "days": [
+        {
+          "id": "p2d2",
+          "indicator": "Day 2 — Tue",
+          "title": "Loaded Mobility + Hip / T-Spine Activation",
+          "exercises": [
+            {
+              "name": "World's Greatest Stretch",
+              "sets": "2 × 5 / side",
+              "cue": "Elbow to ground, rotate to sky; move slowly"
+            },
+            {
+              "name": "90/90 Transitions",
+              "sets": "2 × 10 transitions",
+              "cue": "Shift between sides with control; stay upright"
+            },
+            {
+              "name": "Overhead Squat (dowel / PVC pipe)",
+              "sets": "2 × 10",
+              "cue": "Arms straight overhead; heels flat; watch for forward lean"
+            },
+            {
+              "name": "Half-Kneeling Thoracic Rotation",
+              "sets": "3 × 12 / side",
+              "cue": "Light band adds resistance at end range"
+            },
+            {
+              "name": "Hip 90/90 with Forward Lean",
+              "sets": "2 × 10 / side",
+              "cue": "Hinge forward over front leg; increase range gradually"
+            },
+            {
+              "name": "Prone Scorpion",
+              "sets": "2 × 8 / side",
+              "cue": "Reach foot to opposite side; feel hip rotation"
+            },
+            {
+              "name": "Shoulder CARs",
+              "sets": "2 × 5 / arm",
+              "cue": "Slow full circle; feel each position in the movement"
+            }
+          ]
+        },
+        {
+          "id": "p2d3",
+          "indicator": "Day 3 — Wed",
+          "title": "Lower Body Strength — Progressive Load",
+          "exercises": [
+            {
+              "name": "Goblet Squat (add weight)",
+              "sets": "4 × 10",
+              "cue": "Add 10–15 lbs from Phase 1; maintain form"
+            },
+            {
+              "name": "Single-Leg Romanian Deadlift",
+              "sets": "3 × 8 / side",
+              "cue": "Hinge at hip; rear leg floats back for balance"
+            },
+            {
+              "name": "Lateral Lunge",
+              "sets": "3 × 10 / side",
+              "cue": "Chest tall; push knee out over toe"
+            },
+            {
+              "name": "Sumo Deadlift (moderate)",
+              "sets": "3 × 10",
+              "cue": "Wide stance; push floor away; hips hinge to bar"
+            },
+            {
+              "name": "Single-Leg Balance — Eyes Closed",
+              "sets": "3 × 20 sec / side",
+              "cue": "Harder proprioceptive demand than Phase 1"
+            },
+            {
+              "name": "Mini-Band Squat Walkout",
+              "sets": "3 × 12",
+              "cue": "Stay low in squat; walk out 4 steps, walk back"
+            }
+          ]
+        },
+        {
+          "id": "p2d4",
+          "indicator": "Day 4 — Thu",
+          "title": "Rotational Core + Anti-Rotation",
+          "exercises": [
+            {
+              "name": "Pallof Press + Rotation (add step)",
+              "sets": "3 × 10 / side",
+              "cue": "After pressing out, rotate away from anchor"
+            },
+            {
+              "name": "Band Chop — Both Directions",
+              "sets": "3 × 10 / side / dir",
+              "cue": "Pivot back foot; separate hip and shoulder turn"
+            },
+            {
+              "name": "Copenhagen Side Plank",
+              "sets": "3 × 20 sec / side",
+              "cue": "Top leg on bench; challenges inner thigh + core"
+            },
+            {
+              "name": "Rotational Med Ball Toss",
+              "sets": "3 × 10 / side",
+              "cue": "Step into rotation; let back foot pivot naturally"
+            },
+            {
+              "name": "Half-Kneeling Pallof Press (anti-extension)",
+              "sets": "3 × 10 / side",
+              "cue": "Press overhead without arching lower back"
+            },
+            {
+              "name": "X-Factor Drill with Band",
+              "sets": "3 × 12",
+              "cue": "Band at hip level; create hip-shoulder separation"
+            }
+          ]
+        },
+        {
+          "id": "p2d5",
+          "indicator": "Day 5 — Fri",
+          "title": "Full Body Integration + Kinetic Chain",
+          "exercises": [
+            {
+              "name": "Reverse Lunge + Rotation over Lead Leg",
+              "sets": "3 × 10 / side",
+              "cue": "Rotate torso to match front knee direction"
+            },
+            {
+              "name": "Single-Arm Cable Row with Hip Drive",
+              "sets": "3 × 10 / side",
+              "cue": "Drive with hips; let arm follow"
+            },
+            {
+              "name": "Squat to Overhead Press",
+              "sets": "3 × 10",
+              "cue": "Initiate press as you come out of squat"
+            },
+            {
+              "name": "Lateral Lunge + Reach to Ground",
+              "sets": "3 × 8 / side",
+              "cue": "Mimics the lateral weight shift of the golf swing"
+            },
+            {
+              "name": "Standing Resisted Hip Turn (band at pelvis)",
+              "sets": "3 × 15 / side",
+              "cue": "Isolate hip rotation; upper body stays square"
+            },
+            {
+              "name": "Swing Simulation — Slow Motion with Band",
+              "sets": "3 × 8 / side",
+              "cue": "Focus on hip clearing before shoulder turn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phase3",
+      "phase_key": "p3",
+      "number": 3,
+      "card_label": "Weeks 5–6",
+      "card_name": "Power",
+      "card_weeks": "8 Workouts",
+      "card_focus": "Introduce explosive training. Med ball, plyometrics, speed chops. Club head velocity begins.",
+      "card_tags": [
+        "Explosive",
+        "Med Ball",
+        "Velocity"
+      ],
+      "header_color": "rgba(200,100,60,.10)",
+      "accent_color": "#e0916a",
+      "header_title": "Power",
+      "header_subtitle": "Weeks 5–6 · Explosive Training · Rate of Force Development",
+      "description": "Add explosive elements. Rest 90 seconds between power sets — start each explosive set fresh. Form before speed.",
+      "baseline_box": {
+        "title": "Monday — Same Baseline Assessment (30 Min)",
+        "subtitle": "By Week 5 you should see measurable gains in the broad jump and rotational throw vs. Week 1.",
+        "sections": []
+      },
+      "days": [
+        {
+          "id": "p3d2",
+          "indicator": "Day 2 — Tue",
+          "title": "Mobility + Explosive Activation",
+          "exercises": [
+            {
+              "name": "Full Mobility Circuit (Phase 1–2 key moves)",
+              "sets": "1 round × 5 each",
+              "cue": "15 minutes; move with intent, not just stretching"
+            },
+            {
+              "name": "Mini-Band Clamshell",
+              "sets": "2 × 15 / side",
+              "cue": "Activates glute med; key for trail hip rotation"
+            },
+            {
+              "name": "Fire Hydrant",
+              "sets": "2 × 12 / side",
+              "cue": "Full hip external rotation; keep pelvis stable"
+            },
+            {
+              "name": "Band Pull-Apart",
+              "sets": "3 × 15",
+              "cue": "Straight arms; squeeze shoulder blades at end"
+            },
+            {
+              "name": "Face Pull (band)",
+              "sets": "3 × 15",
+              "cue": "Pull to eye level; externally rotate at end range"
+            },
+            {
+              "name": "Jump Rope or High Knees",
+              "sets": "3 × 30 sec",
+              "cue": "CNS activation before power work"
+            }
+          ]
+        },
+        {
+          "id": "p3d3",
+          "indicator": "Day 3 — Wed",
+          "title": "Lower Body Power",
+          "exercises": [
+            {
+              "name": "Box Jump (or Broad Jump)",
+              "sets": "3 × 5",
+              "cue": "Land softly in squat; full reset between reps"
+            },
+            {
+              "name": "Loaded Goblet Squat (heavier)",
+              "sets": "4 × 8",
+              "cue": "Challenge last 2 reps; maintain form"
+            },
+            {
+              "name": "Split Squat Jump",
+              "sets": "3 × 6 / side",
+              "cue": "Jump off lead leg; land and stabilize"
+            },
+            {
+              "name": "Single-Leg Deadlift (increase weight)",
+              "sets": "3 × 8 / side",
+              "cue": "Slow eccentric (3 sec down); fast concentric"
+            },
+            {
+              "name": "Lateral Bound",
+              "sets": "3 × 6 / side",
+              "cue": "Push off outside foot; land and stabilize before next rep"
+            },
+            {
+              "name": "Kettlebell Swing",
+              "sets": "3 × 12",
+              "cue": "Hip hinge power; arms are just a hook"
+            }
+          ]
+        },
+        {
+          "id": "p3d4",
+          "indicator": "Day 4 — Thu",
+          "title": "Rotational Power",
+          "exercises": [
+            {
+              "name": "Med Ball Rotational Scoop Toss (wall)",
+              "sets": "3 × 8 / side",
+              "cue": "Drive from ground up; let hip lead the rotation"
+            },
+            {
+              "name": "Med Ball Slam",
+              "sets": "3 × 8",
+              "cue": "Full overhead reach; drive down with whole body"
+            },
+            {
+              "name": "Explosive Band Chop (max speed)",
+              "sets": "3 × 8 / side",
+              "cue": "Same pattern as Phases 1–2; now do it fast"
+            },
+            {
+              "name": "Explosive Step + Rotate",
+              "sets": "3 × 8 / side",
+              "cue": "Step, shift weight, fire hips, rotate — stop at impact position"
+            },
+            {
+              "name": "Pallof Press + Fast Rotation",
+              "sets": "3 × 10 / side",
+              "cue": "Control press; rotate at speed; resist return"
+            },
+            {
+              "name": "Rapid Lateral Shuffle",
+              "sets": "3 × 20 sec",
+              "cue": "Stay low; builds lateral leg drive for weight transfer"
+            }
+          ]
+        },
+        {
+          "id": "p3d5",
+          "indicator": "Day 5 — Fri",
+          "title": "Full Body Power Integration",
+          "exercises": [
+            {
+              "name": "KB Swing (2-hand, heavy)",
+              "sets": "3 × 12",
+              "cue": "Snap hips; don't squat — it's a hinge"
+            },
+            {
+              "name": "Explosive Lateral Lunge",
+              "sets": "3 × 6 / side",
+              "cue": "Push off powerfully; land under control"
+            },
+            {
+              "name": "Single-Arm Med Ball Chest Pass (wall)",
+              "sets": "3 × 8 / side",
+              "cue": "Rotate into pass; mimic follow-through position"
+            },
+            {
+              "name": "Rotational Row — Speed Focus (cable/band)",
+              "sets": "3 × 8 / side",
+              "cue": "Drive with hip; arm follows"
+            },
+            {
+              "name": "Swing Plane Drill with Resistance Band",
+              "sets": "3 × 10 / side",
+              "cue": "Band at wrist height; feel resistance through impact zone"
+            },
+            {
+              "name": "Jump Squat (bodyweight)",
+              "sets": "3 × 6",
+              "cue": "Land quietly; power finisher"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phase4",
+      "phase_key": "p4",
+      "number": 4,
+      "card_label": "Weeks 7–8",
+      "card_name": "Peak",
+      "card_weeks": "8 Workouts",
+      "card_focus": "Maximum intensity. Reduce volume, increase load and speed. Full transfer to swing.",
+      "card_tags": [
+        "Max Effort",
+        "Peak Speed"
+      ],
+      "header_color": "rgba(140,80,180,.10)",
+      "accent_color": "#c090e0",
+      "header_title": "Peak",
+      "header_subtitle": "Weeks 7–8 · Max Intensity · Full Integration",
+      "description": "Maximum intensity. All patterns are familiar — the goal is expressing power efficiently. Rest 90–120 seconds between sets. Compare Week 8 baseline to Week 1.",
+      "baseline_box": {
+        "title": "Monday — Final Baseline Comparison (30 Min)",
+        "subtitle": "Week 8 scores are your performance benchmark — compare to Week 1 across all metrics.",
+        "sections": []
+      },
+      "days": [
+        {
+          "id": "p4d2",
+          "indicator": "Day 2 — Tue",
+          "title": "Mobility + CNS Primer",
+          "exercises": [
+            {
+              "name": "Full Swing Warm-Up Sequence",
+              "sets": "10 min",
+              "cue": "Slow-motion → half swings → full swings; feel the sequencing"
+            },
+            {
+              "name": "Activation: Band Pull-Aparts, Clamshells, Fire Hydrants",
+              "sets": "1 × 15 each",
+              "cue": "5 minutes; wake up glutes + posterior shoulder"
+            },
+            {
+              "name": "Jump Rope or Skipping",
+              "sets": "3 × 30 sec",
+              "cue": "CNS primer; light and fast"
+            },
+            {
+              "name": "Speed Swings (no ball)",
+              "sets": "3 × 10 swings",
+              "cue": "Maximum rotation and hip clearance; feel the whoosh"
+            },
+            {
+              "name": "Tempo Pause Swings",
+              "sets": "3 × 5 swings",
+              "cue": "Pause at top of backswing; feel hip-shoulder separation"
+            }
+          ]
+        },
+        {
+          "id": "p4d3",
+          "indicator": "Day 3 — Wed",
+          "title": "Strength-Power",
+          "exercises": [
+            {
+              "name": "Trap Bar Deadlift or Heavy Goblet Squat",
+              "sets": "4 × 5 (heavy)",
+              "cue": "Last rep should be challenging; form above all"
+            },
+            {
+              "name": "Broad Jump (max effort)",
+              "sets": "4 × 4",
+              "cue": "Full reset between reps; compare to baseline"
+            },
+            {
+              "name": "Box Jump",
+              "sets": "4 × 4",
+              "cue": "Step down, don't jump down; protect the landing"
+            },
+            {
+              "name": "Single-Leg RDL (heavy)",
+              "sets": "3 × 6 / side",
+              "cue": "Control the descent; explode up"
+            },
+            {
+              "name": "Lateral Bound (max distance)",
+              "sets": "3 × 5 / side",
+              "cue": "Stick each landing for 2 sec before next rep"
+            }
+          ]
+        },
+        {
+          "id": "p4d4",
+          "indicator": "Day 4 — Thu",
+          "title": "Rotational Power Peak",
+          "exercises": [
+            {
+              "name": "Med Ball Max Rotational Throw (wall)",
+              "sets": "4 × 5 / side",
+              "cue": "Max effort every rep; compare distance to baseline"
+            },
+            {
+              "name": "Med Ball Slam (heavy)",
+              "sets": "4 × 6",
+              "cue": "Full overhead stretch; maximum ground force down"
+            },
+            {
+              "name": "Cable/Band Swing Simulation (max speed)",
+              "sets": "4 × 8 / side",
+              "cue": "Full swing simulation; pivot back foot; drive through"
+            },
+            {
+              "name": "Resisted Hip Turn (band) — Speed",
+              "sets": "3 × 12 / side",
+              "cue": "Fast rotation; controlled deceleration"
+            },
+            {
+              "name": "Jump Squat",
+              "sets": "3 × 5",
+              "cue": "Explode up; use as power finisher"
+            }
+          ]
+        },
+        {
+          "id": "p4d5",
+          "indicator": "Day 5 — Fri",
+          "title": "Full Kinetic Chain + Cool Down",
+          "exercises": [
+            {
+              "name": "Full Swing Warm-Up Sequence",
+              "sets": "10 min",
+              "cue": "Slow-motion → half → full swings; feel the sequencing"
+            },
+            {
+              "name": "Speed Swing Training (resistance band)",
+              "sets": "3 × 10",
+              "cue": "Band adds resistance through impact zone; reinforces lag"
+            },
+            {
+              "name": "Hip-to-Shoulder Separation Drill",
+              "sets": "3 × 12",
+              "cue": "Lead hip fires first; shoulders follow; feel the separation"
+            },
+            {
+              "name": "Single-Leg Balance + Swing Simulation",
+              "sets": "3 × 8 / side",
+              "cue": "Balance on lead leg; simulate impact and follow-through"
+            },
+            {
+              "name": "Full Mobility Cool Down",
+              "sets": "5–7 min",
+              "cue": "90/90 hip, thoracic rotation, shoulder cross-body; hold 60 sec each"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "key": "shoulder_turn_r_deg",
+      "label": "Shoulder Turn R (deg)",
+      "unit": "deg"
+    },
+    {
+      "key": "shoulder_turn_l_deg",
+      "label": "Shoulder Turn L (deg)",
+      "unit": "deg"
+    },
+    {
+      "key": "thoracic_rotation_r",
+      "label": "Thoracic Rotation R",
+      "unit": ""
+    },
+    {
+      "key": "thoracic_rotation_l",
+      "label": "Thoracic Rotation L",
+      "unit": ""
+    },
+    {
+      "key": "single_leg_balance_r_sec",
+      "label": "Single-Leg Balance R (sec)",
+      "unit": "sec"
+    },
+    {
+      "key": "single_leg_balance_l_sec",
+      "label": "Single-Leg Balance L (sec)",
+      "unit": "sec"
+    },
+    {
+      "key": "bodyweight_squat_reps_per_min",
+      "label": "Bodyweight Squat (reps/min)",
+      "unit": "reps/min"
+    },
+    {
+      "key": "push_up_reps_30_sec",
+      "label": "Push-Up (reps/30 sec)",
+      "unit": "reps/30 sec"
+    },
+    {
+      "key": "side_plank_r_sec",
+      "label": "Side Plank R (sec)",
+      "unit": "sec"
+    },
+    {
+      "key": "side_plank_l_sec",
+      "label": "Side Plank L (sec)",
+      "unit": "sec"
+    },
+    {
+      "key": "broad_jump_distance",
+      "label": "Broad Jump (distance)",
+      "unit": ""
+    },
+    {
+      "key": "med_ball_throw_r",
+      "label": "Med Ball Throw R",
+      "unit": ""
+    },
+    {
+      "key": "med_ball_throw_l",
+      "label": "Med Ball Throw L",
+      "unit": ""
+    },
+    {
+      "key": "hip_90_90_r",
+      "label": "Hip 90/90 R",
+      "unit": ""
+    },
+    {
+      "key": "hip_90_90_l",
+      "label": "Hip 90/90 L",
+      "unit": ""
+    },
+    {
+      "key": "hip_hinge_wall_test",
+      "label": "Hip Hinge Wall Test",
+      "unit": ""
+    }
+  ],
+  "references": [
+    {
+      "text": "Lephart, S.M., Smoliga, J.M., Myers, J.B., et al. (2007). An eight-week golf-specific exercise program improves physical characteristics, swing mechanics, and golf performance in recreational golfers. Journal of Strength and Conditioning Research, 21(3), 860–869.",
+      "href": "https://chs.uky.edu/sites/default/files/2023-12/JSCR_An%20eight-week%20golf-specific%20exercise%20program.pdf",
+      "link_label": "↗ PDF"
+    },
+    {
+      "text": "Uthoff, A., et al. Eight-week combined program enhanced club head speed (4.1%) and hitting distance (5.2%). Cited in: Brumitt, J. et al. (2023). The Golfer's Fore, Fore+, and Advanced Fore+ Exercise Program.",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10324324/",
+      "link_label": "↗ PMC10324324"
+    },
+    {
+      "text": "Thoreson, S., DPT, Golf Specialist, University of Utah Health Golf Clinic. (2025). Strength Training Guide for a Better Golf Game.",
+      "href": "https://healthcare.utah.edu/healthfeed/2025/07/your-strength-training-guide-better-golf-game",
+      "link_label": "↗ University of Utah Health"
+    },
+    {
+      "text": "McHugh, M.P., et al. Transverse plane hip flexibility accounts for 48% of variability in ball speed. Cited in Brumitt et al. (2023).",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10324324/",
+      "link_label": "↗ PMC10324324"
+    },
+    {
+      "text": "Campbell, A., et al. (2007). Resistance training for performance and injury prevention in golf. Journal of the Canadian Chiropractic Association.",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1839980/",
+      "link_label": "↗ PMC1839980"
+    },
+    {
+      "text": "Carroll, M. (TPI Certified). 5 Pillars of Golf Strength and Conditioning. Titleist Performance Institute.",
+      "href": "https://www.mytpi.com/articles/fitness/5-pillars-of-golf-strength-and-conditioning-for-golfers",
+      "link_label": "↗ TPI"
+    },
+    {
+      "text": "Fit For Golf. Off-Season Golf Workouts: Build Mobility, Strength & Club Head Speed. (November 2025).",
+      "href": "https://fitforgolf.blog/off-season-golf-workouts-build-mobility-strength-club-head-speed/",
+      "link_label": "↗ fitforgolf.blog"
+    }
+  ],
+  "instructions": {
+    "Shoulder Turn": [
+      "Stand in your golf address posture: feet shoulder-width apart, slight knee bend, hips hinged forward.",
+      "Cross your arms over your chest, each hand gripping the opposite shoulder.",
+      "Keeping your lower body as still as possible, rotate your torso as if completing a backswing.",
+      "Have a partner measure or photograph the position. Note where your shirt logo ends up relative to the target line.",
+      "Repeat in both directions and record the best reading."
+    ],
+    "Hip 90/90 Sit": [
+      "Sit on the floor and position your front leg so your shin is perpendicular to your torso (90° at the hip and knee).",
+      "Position your rear leg to the side so it also forms a 90° angle at the hip and knee.",
+      "Without using your hands, try to sit upright so your torso is tall and your spine is neutral.",
+      "Note how difficult it is to achieve an upright position without rounding your lower back.",
+      "Record each side as Easy, Moderate, or Difficult."
+    ],
+    "Half-Kneeling Thoracic Rotation": [
+      "Take a half-kneeling position with one knee on the floor and one foot forward.",
+      "Place the hand of your top side behind your head, elbow pointed out.",
+      "Keeping your lower back neutral and your hips square to the front, rotate your upper body to bring your elbow toward the ceiling.",
+      "Pause briefly at end range, then return to start.",
+      "Keep your front foot planted and resist any hip rotation."
+    ],
+    "Hip Hinge Wall Test": [
+      "Stand approximately 6 inches from a wall, facing away from it.",
+      "Without bending your knees excessively, push your hips backward as if closing a car door with your glutes.",
+      "Keep your chest up and your spine long as you hinge forward.",
+      "Note whether your lower back rounds before your torso reaches roughly 45° from vertical.",
+      "Record: Pass (neutral spine maintained) or Compensates (lower back rounds early)."
+    ],
+    "Single-Leg Balance": [
+      "Stand on one foot with a slight bend in the knee of the standing leg.",
+      "Keep your hips level — do not allow the non-standing hip to drop.",
+      "Fix your gaze on a stationary point at eye level.",
+      "Time how long you can hold the position without the lifted foot touching the ground.",
+      "Record each side in seconds."
+    ],
+    "Bodyweight Squat (60 sec)": [
+      "Stand with feet shoulder-width apart, toes turned out slightly.",
+      "Keeping your chest tall, push your knees out and sit your hips back and down until your thighs are parallel to the floor.",
+      "Drive through your heels to return to standing.",
+      "Maintain a controlled, rhythmic pace throughout the 60 seconds.",
+      "Count total reps completed."
+    ],
+    "Push-Up (30 sec)": [
+      "Start in a high plank position: hands under shoulders, body in a straight line from head to heels.",
+      "Lower your chest to within an inch of the floor, keeping elbows at roughly 45° from your torso.",
+      "Press back to the start position.",
+      "Maintain a rigid torso — do not allow your hips to sag or pike.",
+      "Count total reps completed in 30 seconds."
+    ],
+    "Side Plank": [
+      "Lie on your side and prop yourself up on one forearm, elbow directly beneath your shoulder.",
+      "Stack your feet or stagger them for stability. Lift your hips off the floor so your body forms a straight line from head to heel.",
+      "Keep your hips pushed upward — resist the urge to let them sag toward the floor.",
+      "Hold the position and time each side separately.",
+      "Record in seconds for left and right."
+    ],
+    "Broad Jump": [
+      "Stand at a line with feet hip-width apart.",
+      "Bend your knees, swing your arms back, then explosively jump forward, swinging arms forward to assist.",
+      "Land softly with bent knees in a balanced squat position.",
+      "Measure from the starting line to the back of your heels at landing.",
+      "Perform 3 attempts and record the best distance."
+    ],
+    "Med Ball Rotational Toss": [
+      "Stand side-on to a solid wall, roughly 3–4 feet away, holding a medicine ball at hip height.",
+      "Rotate your hips and shoulders away from the wall (loading position), then explosively reverse the rotation and release the ball into the wall.",
+      "Let your back foot pivot naturally as you rotate through.",
+      "Catch the rebound or measure how far the ball travels.",
+      "Perform each side and record distance or reps."
+    ],
+    "Cat-Cow": [
+      "Begin on all fours with wrists under shoulders and knees under hips.",
+      "On an inhale, drop your belly toward the floor, lift your chest and tailbone toward the ceiling (Cow position).",
+      "On an exhale, round your spine toward the ceiling, tuck your tailbone under, and drop your head (Cat position).",
+      "Move slowly and deliberately, linking the movement to your breath.",
+      "Complete the full range of motion on each rep without rushing."
+    ],
+    "Hip Circles (standing)": [
+      "Stand with feet hip-width apart and hands on your hips.",
+      "Keeping your upper body and shoulders still, draw large circles with your hips in one direction.",
+      "After completing your set, reverse the direction.",
+      "Focus on maximizing the circle's size without swaying your torso.",
+      "If balance is a challenge, lightly touch a wall."
+    ],
+    "90/90 Hip Stretch": [
+      "Sit on the floor with your front shin perpendicular to your body and your rear shin running behind you, each leg forming a 90° angle.",
+      "Sit tall with your spine in a neutral position — do not round forward.",
+      "Press both glutes toward the floor and hold. Resist the urge to support yourself with your hands.",
+      "To increase the stretch, hinge slightly forward from your hips (not your spine) over the front leg.",
+      "Hold for the prescribed time then switch sides."
+    ],
+    "A-Frame Stretch": [
+      "Stand with feet wider than hip-width, hinge forward at the hips with your knees slightly bent until your torso is roughly parallel to the floor.",
+      "Place one elbow on the inside of your forward knee.",
+      "With your other arm, reach long toward the ground, then sweep it up toward the ceiling, rotating from your thoracic spine.",
+      "Hold briefly at the top, then lower and repeat.",
+      "Switch the reaching arm each rep and note how far you can open the chest."
+    ],
+    "Brettzel Stretch": [
+      "Lie on your side with your body in a straight line.",
+      "Bring your top leg up to a 90° angle at the hip and support the knee with your bottom hand, pressing it toward the floor.",
+      "With your top hand, grab your bottom ankle and gently pull your heel toward your glutes.",
+      "Keeping your bottom knee pinned to the floor, open your top arm toward the ceiling and let your upper body rotate.",
+      "Hold and breathe. Keep both shoulders as close to the floor as possible."
+    ],
+    "Cross-Body Shoulder Stretch": [
+      "Stand next to a wall and press the back of your shoulder firmly into it to fix the shoulder blade.",
+      "Bring your arm across your chest with the elbow slightly bent.",
+      "Use the other hand to gently press the arm closer to your chest, deepening the stretch in the posterior shoulder.",
+      "Maintain pressure from the wall throughout — this is what makes it effective.",
+      "Hold for the prescribed time and switch sides."
+    ],
+    "Hip Flexor Lunge Stretch": [
+      "Step one foot forward into a deep lunge and lower your rear knee to the floor.",
+      "Keep your torso upright. Tuck your pelvis slightly under — imagine bringing your pubic bone toward your navel.",
+      "You should feel a stretch in the front of your rear hip. If not, slide the rear knee back further.",
+      "Hold the position and breathe into the stretch.",
+      "Avoid arching your lower back — the pelvic tuck is what creates the hip flexor stretch."
+    ],
+    "Goblet Squat (light)": [
+      "Hold a dumbbell or kettlebell vertically at chest height with both hands cupping the top end.",
+      "Stand with feet just outside shoulder-width, toes turned out 15–30°.",
+      "Keeping your chest tall and elbows pointing down between your knees, sit your hips back and down to parallel or below.",
+      "Drive through your heels and push your knees out as you return to standing.",
+      "Use a weight light enough that your form remains perfect for all reps."
+    ],
+    "Romanian Deadlift (BW or light)": [
+      "Stand with feet hip-width apart and a soft bend in your knees.",
+      "Hinge at the hips — push your hips straight back while keeping your spine long and chest up.",
+      "Let your hands (or a light weight) travel down your thighs. Stop when you feel a strong stretch in your hamstrings, typically around mid-shin.",
+      "Squeeze your glutes and drive your hips forward to return to standing.",
+      "Do not round your lower back — if it rounds, you have gone too far."
+    ],
+    "Lateral Band Walk": [
+      "Place a resistance band around your ankles or just above your knees.",
+      "Stand with feet hip-width apart, knees slightly bent, and hips pushed back slightly into a quarter-squat position.",
+      "Step one foot out to the side, then bring the other foot toward it — but do not let them touch.",
+      "Maintain the bent-knee position throughout and keep tension in the band at all times.",
+      "Do not let your knees cave inward. Walk the prescribed distance then reverse direction."
+    ],
+    "Single-Leg Balance (eyes open)": [
+      "Stand on one foot with a slight bend in your knee.",
+      "Keep your hips level — prevent the non-standing hip from dropping.",
+      "Find a fixed point at eye level to focus on.",
+      "Hold the position with as little movement as possible.",
+      "If this is easy, try shifting your weight slightly forward or backward on the standing foot."
+    ],
+    "Glute Bridge": [
+      "Lie on your back with knees bent, feet flat on the floor roughly hip-width apart, heels about 12 inches from your glutes.",
+      "Flatten your lower back against the floor, then drive through your heels to lift your hips toward the ceiling.",
+      "Squeeze your glutes hard at the top — your body should form a straight line from shoulders to knees.",
+      "Hold the top position for 1–2 seconds, then lower under control.",
+      "Avoid arching your lower back at the top — keep the core engaged throughout."
+    ],
+    "Dead Bug": [
+      "Lie on your back with arms pointing straight up toward the ceiling and knees bent at 90° directly above your hips.",
+      "Press your lower back firmly into the floor and maintain this throughout the exercise.",
+      "Slowly lower your right arm overhead while simultaneously extending your left leg toward the floor, stopping just before they touch.",
+      "Return to the starting position and repeat on the opposite sides.",
+      "The lower back must stay flat — if it peels off the floor, reduce the range of motion."
+    ],
+    "Pallof Press (band or cable)": [
+      "Attach a resistance band or cable to a fixed point at chest height. Stand sideways to the anchor point.",
+      "Hold the band with both hands at your chest. Stand far enough that there is significant tension in the band.",
+      "Press the band straight out in front of you until your arms are fully extended — resist the rotational pull of the band.",
+      "Hold for 2 seconds, then return your hands to your chest.",
+      "Your torso should not rotate at any point. This is an anti-rotation exercise."
+    ],
+    "Standing Band Chop (high to low)": [
+      "Attach a band at a high anchor point. Stand sideways to the anchor, feet shoulder-width apart.",
+      "Hold the band with both hands at shoulder height on the anchor side.",
+      "In one fluid motion, rotate your torso and pull the band diagonally down across your body toward the opposite hip, allowing your back foot to pivot.",
+      "Control the return. Hips and shoulders rotate together — do not let one lead excessively.",
+      "Perform all reps on one side before switching."
+    ],
+    "Bird Dog": [
+      "Start on all fours with wrists under shoulders and knees under hips.",
+      "Brace your core and keep your hips level.",
+      "Simultaneously extend your right arm straight forward and your left leg straight back, forming a line from hand to heel.",
+      "Hold for 2 seconds without allowing your hips to rotate or your lower back to arch.",
+      "Return to start and repeat on the opposite sides. Do not rush — quality of movement matters."
+    ],
+    "Russian Twist (bodyweight)": [
+      "Sit on the floor with your knees bent and feet elevated a few inches. Lean back until your torso is at roughly 45°.",
+      "Clasp your hands together in front of your chest.",
+      "Rotate your upper body to the right, bringing your hands toward the floor beside your hip.",
+      "Rotate back through center and continue to the left side. That is one rep.",
+      "Initiate the rotation from your torso, not just your arms. Keep your feet off the floor throughout."
+    ],
+    "Golf Posture Hold": [
+      "Stand with feet shoulder-width apart. Hinge at your hips until your torso is roughly at a 45° angle — this is your address position.",
+      "Let your arms hang naturally below your shoulders.",
+      "Engage your glutes lightly and keep your weight balanced between the balls of your feet and heels.",
+      "Maintain a neutral spine — no rounding of the lower back and no excessive arching.",
+      "Hold the position and breathe normally. Focus on feeling the muscles in your glutes and posterior chain working."
+    ],
+    "Hip Hinge with Arm Rotation": [
+      "Stand with feet shoulder-width apart. Hinge at your hips into golf posture.",
+      "Let one arm hang naturally. Keeping your hips fixed, rotate your upper body to bring that arm across your body and toward the ceiling.",
+      "Feel the rotation happening in your thoracic spine, not your lower back.",
+      "Return to center and repeat. You can progress by reaching further overhead.",
+      "Keep the hips still — if they rotate, you have lost the isolation."
+    ],
+    "Step-Up with Rotation (BW)": [
+      "Stand facing a box or step approximately knee height.",
+      "Step one foot onto the box and drive through that heel to step up, bringing your opposite knee up toward your chest at the top.",
+      "At the top of the step-up, rotate your torso over the lead leg — imagine looking at your lead foot.",
+      "Step back down with control and repeat.",
+      "Focus on balance and control; do not rush the rotation at the top."
+    ],
+    "Wall Squat with Rotation": [
+      "Stand with your back against a smooth wall. Slide down into a squat until your thighs are parallel to the floor.",
+      "Hold the squat position throughout. Place hands at chest height.",
+      "Rotate your upper body to one side, keeping your lower body completely still.",
+      "Return to center and rotate to the other side.",
+      "Your hips and legs do the stabilizing work; your thoracic spine does the rotating."
+    ],
+    "Standing Row with Rotation (band)": [
+      "Anchor a band at chest height. Stand facing the anchor, holding the band with both hands.",
+      "Step back to create tension. Perform a row — pull the band toward your hip — and as you do, rotate your torso in the direction of the pull, allowing your back foot to pivot.",
+      "At the end of the row, your body should be facing sideways, simulating the follow-through of a swing.",
+      "Return to facing the anchor and repeat.",
+      "Think of it as a resisted golf swing finish rather than a simple row."
+    ],
+    "Reverse Lunge with Reach": [
+      "Stand tall. Step one foot back into a reverse lunge, lowering your rear knee toward the floor.",
+      "As you lower, reach the opposite arm diagonally across your body and slightly toward the floor.",
+      "Drive through your forward heel to return to standing and reset.",
+      "The reach creates thoracic rotation under load — the exact demand of the golf swing.",
+      "Keep your front knee tracking over your toe and your torso upright."
+    ],
+    "Swing Posture Breathing Hold": [
+      "Take your golf address position: feet shoulder-width, hip hinge, neutral spine.",
+      "Take a deep breath in and let your ribcage expand laterally (sideways), not just upward.",
+      "As you exhale, feel your core engage naturally, as if someone is about to tap your belly.",
+      "Hold the exhaled position for 2–3 seconds, maintaining your golf posture.",
+      "This trains the core to activate within the golf swing without disrupting posture."
+    ],
+    "World's Greatest Stretch": [
+      "Start in a push-up position. Step your right foot forward to the outside of your right hand.",
+      "Drop your left knee to the floor. You are now in a low lunge.",
+      "Rotate your right arm up toward the ceiling, following it with your eyes.",
+      "Return that arm to the floor, then bring your right elbow toward the floor inside your right foot.",
+      "Cycle between these positions for the prescribed reps. Each rep, try to reach further."
+    ],
+    "90/90 Transitions": [
+      "Sit in the 90/90 position: front leg at 90° and rear leg at 90° behind you.",
+      "To transition, lift both legs and rotate your hips to bring the front leg behind and the rear leg forward.",
+      "Move slowly and with control — do not use your hands unless necessary.",
+      "Aim for a fluid transition where your hips move cleanly from side to side.",
+      "Focus on keeping your torso tall throughout the transition."
+    ],
+    "Overhead Squat (dowel / PVC pipe)": [
+      "Hold a dowel or PVC pipe overhead with a wide grip, arms fully extended.",
+      "Stand with feet slightly wider than shoulder-width, toes turned out.",
+      "Keeping the bar directly over your feet (not drifting forward), squat down as deep as mobility allows.",
+      "The moment your arms drift forward or your heels lift, you have hit your current mobility limit — stop there.",
+      "This exercise diagnoses shoulder, thoracic, and ankle mobility simultaneously."
+    ],
+    "Hip 90/90 with Forward Lean": [
+      "Begin in the standard 90/90 position, sitting tall.",
+      "Hinge forward from your hips over your front leg — keep your spine neutral, not rounded.",
+      "Reach your chest toward your front shin to increase the hip stretch.",
+      "This progression deepens the stretch compared to the basic hold.",
+      "Hold at end range, then return upright. Repeat for reps."
+    ],
+    "Prone Scorpion": [
+      "Lie face down with arms extended to your sides, palms down.",
+      "Bend one knee to 90°. Lift that foot toward the opposite side of your body, reaching it across.",
+      "Let your hip rotate upward naturally as your foot travels.",
+      "Hold briefly, return to start, and repeat on the other side.",
+      "This opens up the hip in external rotation and stretches the hip flexors and anterior chain."
+    ],
+    "Shoulder CARs": [
+      "Stand tall with one arm hanging at your side. Begin drawing the largest possible circle with your thumb in space.",
+      "Move slowly: bring the arm forward, up, and behind the body in a full arc.",
+      "Keep the rest of your body as still as possible throughout.",
+      "Each rep should take 4–6 seconds. The goal is complete range of motion with full control.",
+      "CARs (Controlled Articular Rotations) maintain and improve joint health."
+    ],
+    "Goblet Squat (add weight)": [
+      "Hold a heavier dumbbell or kettlebell at your chest, same grip as Phase 1.",
+      "Perform the same squat mechanics: chest tall, knees tracking over toes, hips below parallel if possible.",
+      "The added weight increases the demand on your lower body and core.",
+      "The last 2 reps should be genuinely challenging. If not, increase weight next session.",
+      "Do not sacrifice depth or spinal position for more weight."
+    ],
+    "Single-Leg Romanian Deadlift": [
+      "Stand on one leg with a slight bend in the knee. Hold a weight in the opposite hand or both hands.",
+      "Hinge at the hip, extending the free leg straight behind you as your torso tilts forward.",
+      "Lower until you feel a strong stretch in your standing leg's hamstring. Keep your spine neutral.",
+      "Drive through your standing heel and squeeze the glute to return upright.",
+      "Keep the movement slow and controlled — this is a balance and hamstring strength exercise."
+    ],
+    "Lateral Lunge": [
+      "Stand with feet hip-width apart. Step one foot out wide to the side.",
+      "Sit your hips back and over the stepping foot, bending that knee while the opposite leg stays straight.",
+      "Keep your chest tall and your foot flat on the floor.",
+      "Drive through your bent leg's heel to return to standing.",
+      "The straight leg should feel a stretch in the inner thigh. Do not let your knee cave inward."
+    ],
+    "Sumo Deadlift (moderate)": [
+      "Stand with feet significantly wider than shoulder-width, toes turned out 30–45°.",
+      "With a neutral spine, hinge at the hips and bend your knees until your hands reach the weight (or floor).",
+      "Drive your knees out over your toes as you push the floor away and extend your hips.",
+      "Squeeze your glutes at the top. Lower under control by hinging at the hips first.",
+      "Keep your chest up throughout — do not allow the lower back to round."
+    ],
+    "Single-Leg Balance — Eyes Closed": [
+      "Stand on one foot as in Phase 1, but this time close your eyes.",
+      "Without visual input, your ankle and core must work much harder to maintain balance.",
+      "Hold for the prescribed time. If you lose balance, open your eyes, reset, and try again.",
+      "This significantly increases proprioceptive demand, directly translating to stability at the top of the backswing.",
+      "Record your best hold time for each side."
+    ],
+    "Mini-Band Squat Walkout": [
+      "Place a mini-band around your ankles. Stand in a quarter-squat position — hips back, slight knee bend.",
+      "Keeping the squat depth consistent, step one foot out to the side, then bring the other foot toward it.",
+      "Walk out 4 steps, then back 4 steps to complete one set.",
+      "Do not let the band snap your knees together. Keep your weight on the outside of your feet.",
+      "This trains the glutes in a sustained, loaded position."
+    ],
+    "Pallof Press + Rotation (add step)": [
+      "Set up in the standard Pallof Press position — band anchored at chest height, standing sideways.",
+      "Press the band straight out, then rotate your body away from the anchor (like a follow-through).",
+      "Step your outside foot to increase the rotation before returning.",
+      "This adds a rotational challenge on top of the anti-rotation, closely mimicking swing demands.",
+      "Control the return — do not let the band yank you back."
+    ],
+    "Band Chop — Both Directions": [
+      "Set up with the band at a high anchor. Perform the high-to-low chop as in Phase 1.",
+      "Then reposition the band at a low anchor and perform a low-to-high lift pattern: start at the opposite hip and drive the band diagonally across your body upward.",
+      "Both patterns are used in the golf swing — the downswing is a chop, the follow-through is a lift.",
+      "Pivot the back foot on each rep. Full hip and shoulder rotation."
+    ],
+    "Copenhagen Side Plank": [
+      "Lie on your side next to a bench or box. Place your top foot on the bench and your body in a straight side plank position.",
+      "Lift your hips off the floor so your body is in a straight diagonal line.",
+      "The top inner thigh and the side core are working hard to maintain this position.",
+      "Hold for the prescribed time. This is significantly harder than a standard side plank.",
+      "Keep your hips from rotating — stay stacked."
+    ],
+    "Rotational Med Ball Toss": [
+      "Stand sideways to a wall, holding a med ball with both hands at hip height on the far side from the wall.",
+      "Rotate away from the wall first (load), then explosively rotate toward the wall, releasing the ball into it.",
+      "Let your back foot pivot naturally as you release — this is the weight transfer of a golf swing.",
+      "Catch the rebound or reset after each throw.",
+      "Start controlled. Speed can increase as you get comfortable with the pattern."
+    ],
+    "Half-Kneeling Pallof Press (anti-extension)": [
+      "Kneel on one knee sideways to the band anchor. Hold the band at your chest.",
+      "Press the band straight overhead (not forward), keeping your lower back neutral.",
+      "Resist the pull of the band, which is trying to arch your lower back.",
+      "Return to chest height with control.",
+      "This trains the core against extension — critical for maintaining posture through the swing."
+    ],
+    "X-Factor Drill with Band": [
+      "Anchor a band at hip height behind you. Stand in golf address posture, holding the band around your hips.",
+      "Keeping your feet planted, rotate your upper body (shoulders) against the resistance of the band while your hips remain relatively square.",
+      "This directly trains the hip-shoulder separation (X-factor) that drives club head speed.",
+      "The greater the separation you can create and hold, the more potential energy is loaded.",
+      "Pause at the top, then release into rotation."
+    ],
+    "Reverse Lunge + Rotation over Lead Leg": [
+      "Step one foot back into a reverse lunge and lower your rear knee toward the floor.",
+      "At the bottom of the lunge, rotate your torso toward your front leg — bring both arms toward the front knee.",
+      "This is exactly the motion of clearing through the ball to your target at impact.",
+      "Drive through the front heel to stand and reset.",
+      "Keep your front knee directly over your foot during the rotation."
+    ],
+    "Single-Arm Cable Row with Hip Drive": [
+      "Set a cable or band at low height. Stand facing the anchor, holding the handle in one hand.",
+      "Start with your hips forward and your arm extended. Simultaneously drive your hip back and row the handle to your hip.",
+      "At the end of the row, your body weight should have shifted to the same side as the rowing arm.",
+      "Return to start. This mimics the hip-drive and pulling action used in the downswing.",
+      "Keep your non-rowing shoulder from pulling back — isolate the rowing side."
+    ],
+    "Squat to Overhead Press": [
+      "Hold dumbbells at shoulder height. Stand with feet shoulder-width apart.",
+      "Perform a squat to parallel. As you drive back up through your heels, press the dumbbells overhead in one continuous motion.",
+      "The timing is key: the press should initiate just as your legs reach full extension.",
+      "Lower the weights back to shoulders as you descend into the next squat.",
+      "This trains the kinetic chain — ground force transferring through the body to the arms."
+    ],
+    "Lateral Lunge + Reach to Ground": [
+      "Step out wide to one side into a lateral lunge.",
+      "As you lower, reach the opposite hand toward the floor on the inside of your bent knee.",
+      "This increases the rotation and loading demand compared to a standard lateral lunge.",
+      "Drive through the bent leg to return to standing.",
+      "Mimics the lateral weight shift combined with body tilt seen in the golf swing."
+    ],
+    "Standing Resisted Hip Turn (band at pelvis)": [
+      "Loop a band around your hips at pelvis height. Anchor it to one side.",
+      "Stand in golf posture. Keeping your upper body square, rotate your hips toward the anchor (against the band's pull).",
+      "This isolates the hip rotators — specifically training the lead hip to clear, which is the key action in the downswing.",
+      "Control the return; do not let the band snap you back.",
+      "Your upper body should remain as still as possible."
+    ],
+    "Swing Simulation — Slow Motion with Band": [
+      "Attach a band to your wrists or hold one end in both hands, anchored to one side.",
+      "Take your golf stance. Perform a full slow-motion swing against the band's resistance.",
+      "Focus on: hips initiating the downswing before the shoulders, then the arms following.",
+      "Pause at the impact position (hips open to target, shoulders square, arms extended).",
+      "The slow-motion tempo allows you to feel and correct the sequencing of the kinetic chain."
+    ],
+    "Full Mobility Circuit (Phase 1–2 key moves)": [
+      "Select 5–6 key movements from Phases 1 and 2: e.g., 90/90 stretch, half-kneeling T-spine rotation, world's greatest stretch, hip circles, A-frame stretch, Brettzel.",
+      "Move through them in a continuous circuit, 5 reps each or 30 seconds each.",
+      "Move with intent — focus on achieving full end range at each position.",
+      "This is not a passive warm-up. You are actively working to maintain and expand your range.",
+      "Time yourself to complete the circuit in approximately 15 minutes."
+    ],
+    "Mini-Band Clamshell": [
+      "Lie on your side with a mini-band around your thighs just above the knees. Knees bent to about 45°, hips stacked.",
+      "Keeping your feet together and your hips stable (do not let them roll back), lift your top knee toward the ceiling like a clamshell opening.",
+      "At the top, squeeze your glute briefly, then lower slowly.",
+      "Do not let your pelvis rotate backward to 'cheat' the movement up.",
+      "This directly activates the glute medius — critical for trail hip rotation in the backswing."
+    ],
+    "Fire Hydrant": [
+      "Begin on all fours, wrists under shoulders, knees under hips.",
+      "Keeping your knee bent at 90°, lift one knee out to the side as high as possible without tilting your pelvis.",
+      "Pause at the top, then lower slowly.",
+      "Think of it as opening your hip in external rotation while keeping your hips level.",
+      "Avoid letting your lower back sag or your weight shift to one side."
+    ],
+    "Band Pull-Apart": [
+      "Hold a resistance band with both hands in front of you at chest height, palms down, hands shoulder-width apart.",
+      "Keeping your arms straight, pull the band apart until your arms are fully extended out to your sides.",
+      "Squeeze your shoulder blades together at the end of the movement.",
+      "Control the return — do not let it snap back.",
+      "This strengthens the posterior shoulder and rotator cuff — important for trail arm control in the backswing."
+    ],
+    "Face Pull (band)": [
+      "Anchor a band at eye level. Hold both ends with an overhand grip, arms extended.",
+      "Pull the band toward your face, leading with your elbows which should flare high.",
+      "At the end of the pull, externally rotate your hands so your thumbs point behind you.",
+      "Pause and squeeze, then return under control.",
+      "This trains posterior shoulder health and is a key injury prevention exercise for golfers."
+    ],
+    "Jump Rope or High Knees": [
+      "If using a jump rope: maintain a light bounce on the balls of your feet, keeping your elbows close to your sides.",
+      "If doing high knees: run in place, driving each knee up to hip height with a quick, rhythmic arm swing.",
+      "Focus on being light and fast on your feet — this is about nervous system activation, not cardio endurance.",
+      "Keep the duration short and the intensity high.",
+      "This primes your nervous system before power work."
+    ],
+    "Box Jump (or Broad Jump)": [
+      "Stand in front of a box with feet shoulder-width apart.",
+      "Bend your knees and swing your arms back, then explosively jump onto the box, landing softly in a squat position with both feet flat.",
+      "Stand fully upright on the box, then step down one foot at a time — do not jump down.",
+      "Full reset between reps. This exercise is about quality, not volume.",
+      "If no box is available, substitute a broad jump for distance and land in a squat."
+    ],
+    "Loaded Goblet Squat (heavier)": [
+      "Use a weight that makes the last 2 reps genuinely challenging.",
+      "Hold the weight at your chest and squat with full range of motion.",
+      "Focus on a powerful concentric phase (driving up) — this is where the power training begins.",
+      "The eccentric (lowering) should remain controlled at a 2-second tempo.",
+      "If you cannot maintain an upright torso, the weight is too heavy."
+    ],
+    "Split Squat Jump": [
+      "Start in a lunge position — one foot forward, one behind. Lower into the lunge.",
+      "Explosively jump straight up off your front foot.",
+      "Switch legs in the air and land in a lunge with the opposite foot forward, absorbing the landing softly.",
+      "Alternatively, stay on the same leg for all reps before switching.",
+      "Focus on landing quietly — a noisy landing means poor force absorption."
+    ],
+    "Single-Leg Deadlift (increase weight)": [
+      "Same technique as Phase 2 single-leg RDL, but with increased weight.",
+      "Slow eccentric: take 3 full seconds to lower your torso forward.",
+      "Fast concentric: drive back to standing in 1 second by contracting your glute.",
+      "This contrast (slow down, fast up) trains rate of force development under balance.",
+      "Keep your hips square throughout — do not let the non-standing hip drop or rotate."
+    ],
+    "Lateral Bound": [
+      "Stand on one leg in a slight quarter-squat. Load the outside of your foot.",
+      "Explosively push off that foot and bound laterally as far as possible, landing on the opposite foot.",
+      "Absorb the landing on the landing leg with a bent knee and hold for 2 seconds before the next rep.",
+      "A two-second stick at each landing is mandatory — this is where the stability training happens.",
+      "Measure your bound distance if you want to track progress."
+    ],
+    "Kettlebell Swing": [
+      "Stand with feet slightly wider than shoulder-width, kettlebell on the floor between your feet.",
+      "Hinge at the hips to grab the bell with both hands, tilting it toward you.",
+      "Hike the bell back between your legs like hiking a football, then drive your hips forward explosively.",
+      "Let the bell float to chest height on the momentum of the hip drive — do not pull it up with your arms.",
+      "Hinge back to absorb the bell on the way down. This is a ballistic hip hinge, not a squat."
+    ],
+    "Med Ball Rotational Scoop Toss (wall)": [
+      "Stand sideways to a wall, feet shoulder-width apart. Hold the med ball at hip level on the far side.",
+      "Load into your back hip (rotate away from the wall). Then explosively reverse — drive off your back foot, rotate your hips, and release the ball into the wall with a scooping motion.",
+      "The energy should come from the ground up: foot, knee, hip, torso, arms.",
+      "Do not muscle the ball with your arms — this is a whole-body hip rotation.",
+      "This directly mimics the golf swing sequence."
+    ],
+    "Med Ball Slam": [
+      "Hold a med ball overhead with both arms extended. Stand with feet shoulder-width apart.",
+      "Rise onto your toes slightly, then drive the ball down into the floor as hard as possible, bending at the hips and knees as you do.",
+      "Use your lat muscles to pull the ball down — think of it as a full-body lat pulldown.",
+      "Catch the rebound or pick the ball up and reset.",
+      "Each rep should be maximum effort. Rest fully between reps."
+    ],
+    "Explosive Band Chop (max speed)": [
+      "Same setup as the Phase 1–2 chop: band at high anchor, standing sideways.",
+      "Perform the same diagonal chop pattern but at maximum speed — be as fast as you possibly can.",
+      "Let your back foot pivot fully as you rotate. The swing should feel athletic and free.",
+      "This is the same pattern you have been training for weeks, now executed at speed.",
+      "Quality of pattern still matters — if the pattern breaks down, slow down slightly."
+    ],
+    "Explosive Step + Rotate": [
+      "Stand in a neutral athletic position, slightly sideways to your target direction.",
+      "Take one step toward the target (weight transfer), then fire your hips open toward the target as fast as possible.",
+      "Let the arms follow the hip rotation — simulate stopping at the impact position.",
+      "The sequence is: step → hips → torso → arms. Practice this order consciously.",
+      "This drills the exact movement sequence of the golf downswing."
+    ],
+    "Pallof Press + Fast Rotation": [
+      "Same setup as Phase 2, but after pressing the band out, rotate away from the anchor at speed.",
+      "The challenge is controlling the eccentric return — resist the band rapidly pulling you back.",
+      "This trains deceleration after rotation, which is critical for spine health and follow-through.",
+      "Keep your core engaged throughout. Do not let your lower back arch at end rotation.",
+      "Increase band resistance if the rotation feels too easy."
+    ],
+    "Rapid Lateral Shuffle": [
+      "Stand in an athletic stance, knees bent, weight on the balls of your feet.",
+      "Shuffle laterally as quickly as possible for the prescribed time.",
+      "Push off the outside foot and land on the inside foot, immediately pushing off again.",
+      "Stay low — do not stand up between steps. The movement should be quick and light.",
+      "This develops the lateral leg drive and weight transfer speed needed in the golf swing."
+    ],
+    "KB Swing (2-hand, heavy)": [
+      "Use a heavier kettlebell than in the previous session. Technique remains identical.",
+      "The heavier load forces you to generate more ground force to move the bell.",
+      "Focus on the hinge: if you feel it in your lower back, you are squatting instead of hinging.",
+      "At the top of the swing, squeeze your glutes and brace your core hard.",
+      "Heavy swings build the posterior chain power that drives the golf swing."
+    ],
+    "Explosive Lateral Lunge": [
+      "Stand with feet hip-width apart. Quickly step out to one side into a deep lateral lunge.",
+      "At the bottom of the lunge, immediately and powerfully push off through that foot back to standing.",
+      "The push-off should be explosive — your foot is only on the ground long enough to absorb and redirect force.",
+      "Land back with control and reset before the next rep.",
+      "This develops the lateral power generation and weight shift speed of the swing."
+    ],
+    "Single-Arm Med Ball Chest Pass (wall)": [
+      "Stand facing a wall about 3–4 feet away. Hold the med ball in one hand at chest height.",
+      "As you release the ball into the wall, rotate your entire body toward the wall — similar to a follow-through.",
+      "Catch the rebound and rotate back to load the next rep.",
+      "The rotation should feel like the finish of a golf swing, with your throwing arm extended and body facing the wall.",
+      "Switch sides and perform equal reps on both."
+    ],
+    "Rotational Row — Speed Focus (cable/band)": [
+      "Same as the Phase 2 row but performed at maximum speed.",
+      "Drive your hip first — this is the trigger. The arm follows the hip rotation.",
+      "The goal is to feel the kinetic chain: hip drives first, shoulder follows, arm arrives last.",
+      "This sequencing is identical to the golf swing's downswing-to-impact chain.",
+      "If your arm is driving the movement instead of your hip, slow down and reset the pattern."
+    ],
+    "Swing Plane Drill with Resistance Band": [
+      "Attach a band to your wrists or hold it in your lead hand, anchored to one side at wrist height.",
+      "Take your golf stance. Perform practice swings against the band's resistance through the impact zone.",
+      "Focus on: keeping the band taut through the impact zone, maintaining your swing path, and feeling the resistance highlight where your swing crosses the ideal plane.",
+      "The band provides real-time feedback on swing path.",
+      "Perform in slow motion first, then build to normal speed."
+    ],
+    "Jump Squat (bodyweight)": [
+      "Stand with feet shoulder-width apart. Squat to parallel, then explosively jump as high as possible.",
+      "Swing your arms up to assist the jump.",
+      "Land softly with bent knees in a squat position, absorbing the impact through your legs — not your joints.",
+      "Fully reset before each rep. This is a power exercise, not a cardio exercise.",
+      "Use this as a finisher to express maximum lower body power after the session."
+    ],
+    "Full Swing Warm-Up Sequence": [
+      "Begin with 5 very slow-motion swings, focusing on sequencing: hips first, then shoulders, then arms.",
+      "Progress to 5 half-speed swings, reaching the top of the backswing and pausing to feel the X-factor.",
+      "Perform 5 full-speed swings, focusing on hip clearance and club head speed.",
+      "Between each group, take 20–30 seconds to reset and feel what changed.",
+      "The goal is progressive activation of the full swing pattern — not hitting balls, but ingraining the motor pattern."
+    ],
+    "Activation: Band Pull-Aparts, Clamshells, Fire Hydrants": [
+      "Perform each exercise back-to-back with no rest: 15 band pull-aparts, 15 clamshells per side, 12 fire hydrants per side.",
+      "These target the posterior shoulder (pull-aparts), glute medius (clamshells), and hip external rotators (fire hydrants).",
+      "All three muscle groups are critical for a powerful, injury-free swing.",
+      "Move at a moderate pace — these are activation exercises, not exhaustion sets.",
+      "Take 30–60 seconds rest after the full circuit before moving on."
+    ],
+    "Jump Rope or Skipping": [
+      "Keep jumps very light — this is CNS activation, not cardio training.",
+      "Focus on rhythm and quick, light contact with the floor.",
+      "You can vary between single bounces, alternating feet, and high knees within the same set.",
+      "If you do not have a jump rope, perform light skipping in place.",
+      "30 seconds should leave you feeling energized, not winded."
+    ],
+    "Speed Swings (no ball)": [
+      "Take your golf stance with a club or swing trainer.",
+      "Perform full swings at maximum effort, focusing on generating the loudest whoosh from the club head.",
+      "The whoosh should occur at the impact zone — if it comes too early, you are casting (releasing the club too soon).",
+      "Between swings, shake your arms out and take a breath to reset.",
+      "These are not practice swings — they are max-effort speed swings."
+    ],
+    "Tempo Pause Swings": [
+      "Take your golf stance. Begin a slow backswing, pausing completely at the top for 3 full seconds.",
+      "During the pause, consciously feel: your weight on your trail side, your lead arm across your chest, your hips and shoulders at maximum separation.",
+      "Then initiate the downswing from the lead hip — not the arms.",
+      "This trains the X-factor and the correct downswing initiation sequence.",
+      "Do not rush the pause. The discomfort of holding the position is the training stimulus."
+    ],
+    "Trap Bar Deadlift or Heavy Goblet Squat": [
+      "Trap Bar: Stand inside the hex bar with feet hip-width apart. Grip the handles, hinge at the hips with a neutral spine, and drive through the floor to stand. Lower under control.",
+      "Heavy Goblet: Hold the heaviest weight you can manage with good form. Squat to parallel, pause for 1 second, then drive up powerfully.",
+      "Both variations: the final reps should be at or near maximal effort with no form breakdown.",
+      "Rest fully (2–3 minutes) between sets — this is strength training, not conditioning.",
+      "This is the peak strength session of the entire 8-week program."
+    ],
+    "Broad Jump (max effort)": [
+      "Same technique as the baseline test: two-foot jump from a stand for maximum distance.",
+      "On these reps, the intent is maximum effort — record your distance each set.",
+      "You should see a significant improvement over your Week 1 baseline by this point.",
+      "Land softly in a balanced squat position with full control.",
+      "Full reset between reps — walk back slowly and take 30–45 seconds before the next attempt."
+    ],
+    "Box Jump": [
+      "Stand facing the box, feet shoulder-width apart.",
+      "Perform a quick countermovement (short dip) and jump explosively onto the box, landing softly in a squat.",
+      "Stand fully upright on the box, then step down one foot at a time.",
+      "At this stage in the program, the jumps should feel powerful and confident.",
+      "If they feel effortful or tentative, rest longer between sets."
+    ],
+    "Single-Leg RDL (heavy)": [
+      "Same mechanics as Phase 2–3 versions, now with the heaviest weight you can manage with good form.",
+      "The slow (3 second) eccentric is still mandatory — do not rush the lowering.",
+      "At the top, squeeze the glute hard for 1 second before the next rep.",
+      "If balance breaks down under the heavy load, use a weight that allows full stability.",
+      "Record the weight used — compare to Phase 2 to see your strength progress."
+    ],
+    "Lateral Bound (max distance)": [
+      "Same technique as Phase 3, now aiming for maximum horizontal distance on each bound.",
+      "Push off the standing foot with full power. Reach and extend through the jump.",
+      "Stick the landing for 2 seconds before the next rep — if you cannot stick it, the jump was too large for your current control level.",
+      "Compare your distance to your Phase 3 lateral bound performance.",
+      "Maximum effort on every rep."
+    ],
+    "Med Ball Max Rotational Throw (wall)": [
+      "Same technique as Phase 3: stand sideways to wall, load into back hip, throw with full-body rotation.",
+      "Maximum effort on every throw — you should feel you are throwing as hard as you possibly can.",
+      "Measure the distance the ball travels from the wall on each throw and compare to your baseline test.",
+      "Rest 30–45 seconds between throws to ensure each one is maximum effort.",
+      "By Week 8, your throw distance should show measurable improvement over Week 1."
+    ],
+    "Med Ball Slam (heavy)": [
+      "Use the heaviest med ball you have available (or add weight compared to Phase 3).",
+      "Full overhead reach on every rep — do not shortchange the eccentric loading.",
+      "Drive the ball down with maximum force. The slam should be audible.",
+      "Catch or pick up the ball immediately to maintain rhythm.",
+      "These should feel ferocious — this is peak power output for the upper body and trunk."
+    ],
+    "Cable/Band Swing Simulation (max speed)": [
+      "Phase 3 version at absolute maximum speed.",
+      "Focus on the sequencing: hips open first, torso follows, arms last.",
+      "At max speed, the body's natural tendency is to use the arms first — resist this. The hip still leads.",
+      "Pause between reps — do not fatigue through these. Each should be a max effort.",
+      "These are the most golf-specific training reps in the entire program."
+    ],
+    "Resisted Hip Turn (band) — Speed": [
+      "Same setup as Phase 2 resisted hip turn: band anchored at pelvis level on one side.",
+      "Perform the hip rotation at maximum speed — the fastest rotation you can generate.",
+      "Immediately decelerate and control the return — this deceleration training protects your spine.",
+      "The contrast between fast rotation and controlled deceleration is the key training stimulus.",
+      "Your rotational velocity should be notably faster than Phase 2."
+    ],
+    "Speed Swing Training (resistance band)": [
+      "Attach a light-to-medium resistance band at wrist height. Hold the end in your lead hand or attach to the shaft.",
+      "Swing against the band's resistance, focusing on maintaining your swing path and accelerating through the impact zone.",
+      "The band adds resistance specifically in the impact zone, training the muscles to fire harder at the most critical moment.",
+      "Alternate between resisted swings and free swings — you should notice the free swings feel faster.",
+      "This principle (overspeed contrast) is used at every level of professional golf training."
+    ],
+    "Hip-to-Shoulder Separation Drill": [
+      "Stand in golf posture. Place your hands on your hips.",
+      "Rotate your hips fully toward the target (lead hip clearing) while consciously keeping your shoulders square as long as possible.",
+      "Hold the maximum separation position for 2 seconds, then let the shoulders follow through.",
+      "This drills the X-factor unwind sequence: hips lead, shoulders follow.",
+      "You can use a mirror or video feedback to check that your hips are genuinely leading."
+    ],
+    "Single-Leg Balance + Swing Simulation": [
+      "Balance on your lead leg (the foot that faces the target).",
+      "Simulate your impact and follow-through position: hips rotated to target, arms extended at impact.",
+      "Hold for 2–3 seconds on each rep, focusing on the feeling of being balanced and extended through the ball.",
+      "This trains the terminal balance required to deliver the club consistently.",
+      "If this is easy, close your eyes for an added challenge."
+    ],
+    "Full Mobility Cool Down": [
+      "Perform the following, holding each for 60 seconds per side: 90/90 hip stretch, half-kneeling thoracic rotation, cross-body shoulder stretch.",
+      "Move slowly into each position and breathe deeply, allowing the muscles to relax on each exhale.",
+      "Do not push aggressively into the stretch — at the end of a hard session, the goal is recovery, not gaining range.",
+      "Use this time to mentally review what felt good in today's session.",
+      "This cool down takes 5–7 minutes and significantly improves recovery."
+    ]
+  }
+}

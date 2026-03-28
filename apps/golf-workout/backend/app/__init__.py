@@ -1,0 +1,1 @@
+"""Golf workout application package."""
