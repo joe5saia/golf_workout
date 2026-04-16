@@ -7,16 +7,19 @@ Private FastAPI app for the 8-week golf fitness plan, served under `/golf` and p
 - FastAPI web app served at `/golf/`
 - Structured workout data in `backend/app/data/golf_plan.json`
 - Tracker progress and weekly notes persisted to SQLite
-- Docker Compose deployment behind the shared Traefik `proxy` network
+- Kubernetes deployment behind the shared Traefik ingress controller
 - Automated tests for the page, plan API, progress API, and notes API
 
 ## Project layout
 
 ```text
 apps/golf-workout/
+  deploy.sh
   docker-compose.yml
+  k8s_migration.md
   .env.example
   backend/
+    .dockerignore
     Dockerfile
     requirements.txt
     app/
@@ -64,43 +67,124 @@ cp .env.example .env
 docker compose up --build
 ```
 
-## Deployment on kittenserver
+## Container Image
 
-1. Copy the app to `~/apps/golf-workout`
-2. Create or update `~/apps/golf-workout/.env`
-3. Start the stack:
+The production image is built in GitHub Actions and published to GHCR:
 
-```bash
-cd ~/apps/golf-workout
-docker compose up -d --build
+```text
+ghcr.io/joe5saia/golf-workout
 ```
 
-4. Verify health:
+Deployments should use a `sha-<full-git-sha>` tag rather than `latest`.
+
+## Deployment
+
+The app runs in Kubernetes on `kittenserver`.
+
+| Item | Value |
+|---|---|
+| Source directory | `/home/saiaj/apps/golf_workout` |
+| App root | `/home/saiaj/apps/golf_workout/apps/golf-workout` |
+| Kubernetes manifests | `/home/saiaj/infra/k8s/apps/golf-workout` |
+| Namespace | `golf-workout` |
+| Deployment | `golf-workout` |
+| Service | `golf-workout:8000` |
+| Ingress class | `traefik` |
+| Route | `http://kittenserver-1.taild4e01a.ts.net/golf/` |
+| SQLite data path | `/home/saiaj/infra/k8s/data/golf-workout/golf.db` |
+
+The namespace needs a GHCR image pull secret named `ghcr-pull` because the image
+package is private:
 
 ```bash
-curl -H 'Host: kittenserver-1.taild4e01a.ts.net' http://127.0.0.1/golf/healthz
-curl -H 'Host: kittenserver-1.taild4e01a.ts.net' http://127.0.0.1/golf/
+kubectl create namespace golf-workout --dry-run=client -o yaml | kubectl apply -f -
+
+read -rsp 'GHCR read token: ' GHCR_PAT
+echo
+
+kubectl -n golf-workout create secret docker-registry ghcr-pull \
+  --docker-server=ghcr.io \
+  --docker-username=joe5saia \
+  --docker-password="${GHCR_PAT}" \
+  --dry-run=client -o yaml | kubectl apply -f -
+
+unset GHCR_PAT
+```
+
+Deploy the image currently recorded in the Kubernetes manifest:
+
+```bash
+cd /home/saiaj/apps/golf_workout/apps/golf-workout
+./deploy.sh --skip-tests
+```
+
+Deploy a specific GHCR tag:
+
+```bash
+cd /home/saiaj/apps/golf_workout/apps/golf-workout
+./deploy.sh --tag sha-<full-git-sha>
+```
+
+The script applies:
+
+```text
+/home/saiaj/infra/k8s/apps/golf-workout
+```
+
+Then it waits for rollout and validates:
+
+- `/golf/healthz`
+- `/golf/`
+- `/golf/api/plan`
+
+## Kubernetes Notes
+
+- The container exposes port `8000` internally.
+- Traefik routes requests with the configured host and `/golf` base path by default.
+- SQLite is stored on a hostPath-backed persistent volume mounted at `/data`.
+- The persistent volume uses `Retain` so deleting the PVC does not delete the
+  database file.
+
+Useful status commands:
+
+```bash
+kubectl -n golf-workout get deploy,pod,svc,ingress,pvc
+kubectl -n golf-workout rollout status deployment/golf-workout
+kubectl -n golf-workout logs deployment/golf-workout --tail=100
+```
+
+## Legacy Docker Compose Rollback
+
+If the Kubernetes route needs to be backed out, remove the Kubernetes Ingress
+and start the old Compose app:
+
+```bash
+kubectl -n golf-workout delete ingress golf-workout --ignore-not-found
+
+cd /home/saiaj/apps/golf_workout/apps/golf-workout
+docker compose up -d
 ```
 
 ## Operations
 
-- App logs: `docker compose logs -f golf-web`
-- Restart: `docker compose restart golf-web`
-- Stop: `docker compose down`
+- App logs: `kubectl -n golf-workout logs deployment/golf-workout -f`
+- Restart: `kubectl -n golf-workout rollout restart deployment/golf-workout`
+- Stop Kubernetes route: `kubectl -n golf-workout delete ingress golf-workout`
 - Database path in container: `/data/golf.db`
-- Persisted volume: `golf_workout_data`
+- Host data path: `/home/saiaj/infra/k8s/data/golf-workout/golf.db`
 
 ## Backup guidance
 
 Minimum backup set:
 
-- `~/apps/golf-workout`
-- Docker volume data for `golf_workout_data`
+- `/home/saiaj/apps/golf_workout`
+- `/home/saiaj/infra/k8s/apps/golf-workout`
+- `/home/saiaj/infra/k8s/data/golf-workout/golf.db`
 
 Example backup command on the server:
 
 ```bash
-docker run --rm -v golf_workout_data:/from -v $(pwd):/to alpine sh -c 'cd /from && tar -czf /to/golf-workout-data.tgz .'
+tar -czf golf-workout-data.tgz -C /home/saiaj/infra/k8s/data golf-workout
 ```
 
 ## v1 limitations

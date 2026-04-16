@@ -1,34 +1,22 @@
 #!/usr/bin/env bash
-# deploy.sh — Deploy the golf workout app to kittenserver and validate the live URL.
-#
-# Usage:
-#   ./deploy.sh [--skip-tests]
-#
-# Prerequisites:
-#   - SSH access to kittenserver (via ~/.ssh/config alias)
-#   - Tailscale connectivity to kittenserver-1.taild4e01a.ts.net
-#   - rsync installed locally
-#
-# What this script does:
-#   1. Runs the test suite locally (unless --skip-tests)
-#   2. Syncs the app directory to kittenserver:~/apps/golf-workout/
-#   3. Ensures .env exists on the remote (copies .env.example if missing)
-#   4. Builds and restarts the Docker Compose stack
-#   5. Waits for the container to become healthy
-#   6. Validates /golf/healthz, /golf/, and /golf/api/plan on the live URL
+# deploy.sh - Deploy the Golf Workout Kubernetes workload and validate the live route.
 
 set -euo pipefail
 
-readonly REMOTE_HOST="kittenserver"
-readonly REMOTE_APP_DIR="apps/golf-workout"
-LOCAL_APP_DIR="$(cd "$(dirname "$0")" && pwd)"
-readonly LOCAL_APP_DIR
+readonly LOCAL_APP_DIR="$(cd "$(dirname "$0")" && pwd)"
+readonly K8S_APP_DIR="/home/saiaj/infra/k8s/apps/golf-workout"
+readonly IMAGE_REPO="ghcr.io/joe5saia/golf-workout"
+readonly NAMESPACE="golf-workout"
+readonly DEPLOYMENT="golf-workout"
+readonly CONTAINER="golf-workout"
+readonly PULL_SECRET="ghcr-pull"
 readonly LIVE_HOST="kittenserver-1.taild4e01a.ts.net"
 readonly BASE_PATH="/golf"
-readonly HEALTH_RETRIES=15
-readonly HEALTH_DELAY=2
+readonly HEALTH_RETRIES=20
+readonly HEALTH_DELAY=3
 
-# --- Helpers ----------------------------------------------------------------
+run_checks=1
+image=""
 
 info() { printf "\033[1;34m==>\033[0m %s\n" "$1"; }
 ok() { printf "\033[1;32m ✓\033[0m  %s\n" "$1"; }
@@ -38,74 +26,112 @@ die() {
 	exit 1
 }
 
-# --- Step 0: Run local tests ------------------------------------------------
+usage() {
+	cat <<EOF
+Usage:
+  ./deploy.sh [--skip-tests] [--image IMAGE | --tag TAG | TAG]
 
-if [[ "${1:-}" != "--skip-tests" ]]; then
+Examples:
+  ./deploy.sh --tag sha-7bd14f9dc38c07fe34223ec4c2edd15f001cab60
+  ./deploy.sh 7bd14f9dc38c07fe34223ec4c2edd15f001cab60
+  ./deploy.sh --image ghcr.io/joe5saia/golf-workout:sha-7bd14f9dc38c07fe34223ec4c2edd15f001cab60
+
+If no image or tag is provided, the image currently set in the Kubernetes
+deployment manifest is used.
+EOF
+}
+
+manifest_image() {
+	awk '
+		$1 == "image:" && $2 ~ /^ghcr\.io\/joe5saia\/golf-workout:/ {
+			print $2
+			exit
+		}
+	' "${K8S_APP_DIR}/deployment.yaml"
+}
+
+image_from_tag() {
+	local tag="$1"
+
+	if [[ "${tag}" =~ ^ghcr\.io/ ]]; then
+		printf "%s\n" "${tag}"
+	elif [[ "${tag}" =~ ^sha-[0-9a-f]{40}$ ]]; then
+		printf "%s:%s\n" "${IMAGE_REPO}" "${tag}"
+	elif [[ "${tag}" =~ ^[0-9a-f]{40}$ ]]; then
+		printf "%s:sha-%s\n" "${IMAGE_REPO}" "${tag}"
+	else
+		die "Unsupported image tag '${tag}'. Use sha-<40-char-sha>, <40-char-sha>, or a full ghcr.io image."
+	fi
+}
+
+while [[ "$#" -gt 0 ]]; do
+	case "$1" in
+		--skip-tests)
+			run_checks=0
+			shift
+			;;
+		--image)
+			[[ "$#" -ge 2 ]] || die "--image requires a value"
+			image="$2"
+			shift 2
+			;;
+		--tag)
+			[[ "$#" -ge 2 ]] || die "--tag requires a value"
+			image="$(image_from_tag "$2")"
+			shift 2
+			;;
+		-h | --help)
+			usage
+			exit 0
+			;;
+		*)
+			[[ -z "${image}" ]] || die "Only one image or tag may be provided"
+			image="$(image_from_tag "$1")"
+			shift
+			;;
+	esac
+done
+
+[[ -d "${K8S_APP_DIR}" ]] || die "Kubernetes app directory not found: ${K8S_APP_DIR}"
+
+if [[ -z "${image}" ]]; then
+	image="$(manifest_image)"
+	[[ -n "${image}" ]] || die "Could not find a Golf Workout image in ${K8S_APP_DIR}/deployment.yaml"
+	[[ "${image}" != *"sha-REPLACE_ME"* ]] || die "Replace the placeholder image in ${K8S_APP_DIR}/deployment.yaml or pass --tag"
+fi
+
+if [[ "${run_checks}" -eq 1 ]]; then
 	info "Running local test suite"
-	(cd "${LOCAL_APP_DIR}/backend" && uv run pytest -q) || die "Tests failed — aborting deploy"
-	ok "All tests passed"
+	(cd "${LOCAL_APP_DIR}/backend" && uv run --frozen pytest -q) || die "Tests failed; aborting deploy"
+	ok "Local tests passed"
 else
 	info "Skipping local tests (--skip-tests)"
 fi
 
-# --- Step 1: Sync files to kittenserver -------------------------------------
+command -v kubectl >/dev/null || die "kubectl is required"
 
-info "Syncing ${LOCAL_APP_DIR} → ${REMOTE_HOST}:~/${REMOTE_APP_DIR}/"
-
-rsync -az --delete \
-	--exclude '.venv/' \
-	--exclude '.venv313/' \
-	--exclude '__pycache__/' \
-	--exclude '.pytest_cache/' \
-	--exclude '*.pyc' \
-	--exclude '.DS_Store' \
-	--exclude '.env' \
-	--exclude 'uv.lock' \
-	--exclude '.python-version' \
-	--exclude 'local-golf.db' \
-	"${LOCAL_APP_DIR}/" \
-	"${REMOTE_HOST}:~/${REMOTE_APP_DIR}/"
-
-ok "Files synced"
-
-# --- Step 2: Ensure .env exists on remote -----------------------------------
-
-info "Ensuring .env exists on remote"
-
-ssh "${REMOTE_HOST}" bash -s <<'REMOTE_ENV'
-set -euo pipefail
-cd ~/apps/golf-workout
-if [[ ! -f .env ]]; then
-  cp .env.example .env
-  echo "Created .env from .env.example"
-else
-  echo ".env already exists — leaving unchanged"
+info "Checking GHCR pull secret"
+kubectl create namespace "${NAMESPACE}" --dry-run=client -o yaml | kubectl apply -f - >/dev/null
+if ! kubectl -n "${NAMESPACE}" get secret "${PULL_SECRET}" >/dev/null 2>&1; then
+	die "Missing Kubernetes secret ${NAMESPACE}/${PULL_SECRET}. Create it with a GHCR token that has package read access."
 fi
-REMOTE_ENV
+ok "Pull secret exists"
 
-ok ".env ready"
+info "Applying Kubernetes manifests"
+kubectl apply -k "${K8S_APP_DIR}"
+ok "Manifests applied"
 
-# --- Step 3: Build and restart on remote ------------------------------------
+info "Setting deployment image to ${image}"
+kubectl -n "${NAMESPACE}" set image "deployment/${DEPLOYMENT}" "${CONTAINER}=${image}"
+ok "Deployment image updated"
 
-info "Building and restarting Docker Compose stack"
+info "Waiting for rollout"
+kubectl -n "${NAMESPACE}" rollout status "deployment/${DEPLOYMENT}"
+ok "Rollout completed"
 
-ssh "${REMOTE_HOST}" bash -s <<'REMOTE_DEPLOY'
-set -euo pipefail
-cd ~/apps/golf-workout
-docker compose up -d --build --force-recreate 2>&1
-REMOTE_DEPLOY
-
-ok "Stack restarted"
-
-# --- Step 4: Wait for healthy container -------------------------------------
-
-info "Waiting for container to start (up to $((HEALTH_RETRIES * HEALTH_DELAY))s)"
-
+info "Waiting for Traefik route on ${BASE_PATH}"
 for i in $(seq 1 "${HEALTH_RETRIES}"); do
-	# shellcheck disable=SC2029  # LIVE_HOST and BASE_PATH are intentionally expanded locally
-	status=$(ssh "${REMOTE_HOST}" \
-		"curl -s -o /dev/null -w '%{http_code}' -H 'Host: ${LIVE_HOST}' http://127.0.0.1${BASE_PATH}/healthz" \
-		2>/dev/null || true)
+	status="$(curl -s -o /dev/null -w '%{http_code}' -H "Host: ${LIVE_HOST}" "http://127.0.0.1${BASE_PATH}/healthz" 2>/dev/null || true)"
 	if [[ "${status}" == "200" ]]; then
 		ok "Health check passed on attempt ${i}"
 		break
@@ -116,28 +142,24 @@ for i in $(seq 1 "${HEALTH_RETRIES}"); do
 	sleep "${HEALTH_DELAY}"
 done
 
-# --- Step 5: Validate live endpoints ----------------------------------------
-
-info "Validating live endpoints on http://${LIVE_HOST}${BASE_PATH}"
-
 validate_endpoint() {
 	local path="$1"
 	local expected_text="$2"
 	local label="$3"
 
-	local url="http://${LIVE_HOST}${path}"
 	local body
-	body=$(curl -sf --max-time 10 "${url}" 2>/dev/null) || die "${label}: GET ${url} failed"
+	body="$(curl -sf --max-time 10 -H "Host: ${LIVE_HOST}" "http://127.0.0.1${path}" 2>/dev/null)" || die "${label}: request failed"
 
-	if echo "${body}" | grep -qi "${expected_text}"; then
-		ok "${label}: ${url}"
+	if grep -qi "${expected_text}" <<<"${body}"; then
+		ok "${label}: http://${LIVE_HOST}${path}"
 	else
-		fail "${label}: expected '${expected_text}' in response from ${url}"
+		fail "${label}: expected '${expected_text}' in response from http://${LIVE_HOST}${path}"
 		printf "    Response (first 500 chars):\n%.500s\n" "${body}" >&2
 		return 1
 	fi
 }
 
+info "Validating live endpoints"
 errors=0
 validate_endpoint "${BASE_PATH}/healthz" '"status":"ok"' "healthz" || ((errors++))
 validate_endpoint "${BASE_PATH}/" "8-Week Golf Fitness Plan" "main page" || ((errors++))
@@ -148,5 +170,5 @@ if [[ "${errors}" -gt 0 ]]; then
 fi
 
 echo ""
-info "Deployment complete and verified ✓"
+info "Deployment complete and verified"
 printf "    %s\n" "http://${LIVE_HOST}${BASE_PATH}/"
